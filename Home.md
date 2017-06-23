@@ -6,3 +6,9 @@
 * https://codeburst.io/neural-networks-for-algorithmic-trading-volatility-forecasting-and-custom-loss-functions-c030e316ea7e
 ## Tensorflow
 * https://medium.com/@liyin_27935/tensorflow-cpus-and-gpus-configuration-9c223436d4ef
+## Bot
+* https://www.botlibre.com/forum-post?id=5015
+* http://www.zachwhalen.net/posts/how-to-make-a-twitter-bot-with-google-spreadsheets-version-04/
+* https://botwiki.org/bots/
+* https://support.twitter.com/articles/76915
+* https://dev.twitter.com/overview/terms/agreement-and-policy
