@@ -15,3 +15,9 @@
 * https://dev.twitter.com/overview/terms/agreement-and-policy
 ## Sentiment Datasets
 * https://www.w3.org/community/sentiment/wiki/Datasets
+## Visualization
+* https://github.com/plotly/dash
+## Feature engineering
+* https://www.analyticsvidhya.com/blog/2017/04/feature-engineering-in-iot-age-how-to-deal-with-iot-data-and-create-features-for-machine-learning/
+## For Fun
+* https://elitedatascience.com/machine-learning-iteration
