@@ -1,4 +1,5 @@
 # Wish List
+
 ## NER 
 * http://microposts2016.seas.upenn.edu/challenge.html
 * http://www.semantic-web-journal.net/system/files/swj1562.pdf
@@ -12,3 +13,5 @@
 * https://botwiki.org/bots/
 * https://support.twitter.com/articles/76915
 * https://dev.twitter.com/overview/terms/agreement-and-policy
+## Sentiment Datasets
+* https://www.w3.org/community/sentiment/wiki/Datasets
