@@ -24,3 +24,5 @@
 * https://elitedatascience.com/machine-learning-iteration
 ## LSTM
 * https://medium.com/@aidangomez/let-s-do-this-f9b699de31d9
+## Google cloud
+* https://stharrold.github.io/20151208-ipynb-on-gce-from-chrome.html
