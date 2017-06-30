@@ -7,6 +7,9 @@
 * https://codeburst.io/neural-networks-for-algorithmic-trading-volatility-forecasting-and-custom-loss-functions-c030e316ea7e
 ## Tensorflow
 * https://medium.com/@liyin_27935/tensorflow-cpus-and-gpus-configuration-9c223436d4ef
+### Install GPU
+* https://www.tensorflow.org/install/install_linux
+* https://stackoverflow.com/questions/42013316/after-building-tensorflow-from-source-seeing-libcudart-so-and-libcudnn-errors
 ## Bot
 * https://www.botlibre.com/forum-post?id=5015
 * http://www.zachwhalen.net/posts/how-to-make-a-twitter-bot-with-google-spreadsheets-version-04/
