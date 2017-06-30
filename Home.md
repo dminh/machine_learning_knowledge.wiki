@@ -25,6 +25,7 @@
 ## LSTM
 * https://medium.com/@aidangomez/let-s-do-this-f9b699de31d9
 ## Google cloud
+### Running jupyter notebook on cloud VM instance
 * https://stharrold.github.io/20151208-ipynb-on-gce-from-chrome.html
 ## Experience
 ### Install python packages
