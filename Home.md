@@ -26,3 +26,7 @@
 * https://medium.com/@aidangomez/let-s-do-this-f9b699de31d9
 ## Google cloud
 * https://stharrold.github.io/20151208-ipynb-on-gce-from-chrome.html
+## Experience
+### Install python packages
+* Find the missing packages
+* Using `python -c 'import <package>'` to check whether the package is installed
