@@ -1,5 +1,7 @@
 # Wish List
-
+## Deep Learning
+### LSTM
+* https://medium.com/@aidangomez/let-s-do-this-f9b699de31d9
 ## NER 
 * http://microposts2016.seas.upenn.edu/challenge.html
 * http://www.semantic-web-journal.net/system/files/swj1562.pdf
@@ -34,3 +36,6 @@
 ### Install python packages
 * Find the missing packages
 * Using `python -c 'import <package>'` to check whether the package is installed
+## Feature Engineering
+### For time series
+* https://www.analyticsvidhya.com/blog/2017/04/feature-engineering-in-iot-age-how-to-deal-with-iot-data-and-create-features-for-machine-learning/
