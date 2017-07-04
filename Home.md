@@ -1,5 +1,6 @@
 # Wish List
 ## Deep Learning
+* http://yerevann.com/a-guide-to-deep-learning/
 ### LSTM
 * https://medium.com/@aidangomez/let-s-do-this-f9b699de31d9
 ## NER 
