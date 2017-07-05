@@ -1,4 +1,6 @@
 # Wish List
+## Parallel Computing
+* https://medium.com/@ageitgey/quick-tip-speed-up-your-python-data-processing-scripts-with-process-pools-cf275350163a
 ## Deep Learning
 * http://yerevann.com/a-guide-to-deep-learning/
 ### LSTM
