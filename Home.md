@@ -28,8 +28,6 @@
 * https://www.analyticsvidhya.com/blog/2017/04/feature-engineering-in-iot-age-how-to-deal-with-iot-data-and-create-features-for-machine-learning/
 ## For Fun
 * https://elitedatascience.com/machine-learning-iteration
-## LSTM
-* https://medium.com/@aidangomez/let-s-do-this-f9b699de31d9
 ## Google cloud
 ### Running jupyter notebook on cloud VM instance
 * https://stharrold.github.io/20151208-ipynb-on-gce-from-chrome.html
