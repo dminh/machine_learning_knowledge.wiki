@@ -3,6 +3,7 @@
 * https://medium.com/@ageitgey/quick-tip-speed-up-your-python-data-processing-scripts-with-process-pools-cf275350163a
 ## Deep Learning
 * http://yerevann.com/a-guide-to-deep-learning/
+* http://www.kdnuggets.com/2017/06/applying-deep-learning-real-world-problems.html
 ### LSTM
 * https://medium.com/@aidangomez/let-s-do-this-f9b699de31d9
 ## NER 
