@@ -38,6 +38,7 @@
 ### Install python packages
 * Find the missing packages
 * Using `python -c 'import <package>'` to check whether the package is installed
+* pip install boto==2.47.0 gensim==2.2.0 google-compute-engine==2.4.0
 ## Feature Engineering
 ### For time series
 * https://www.analyticsvidhya.com/blog/2017/04/feature-engineering-in-iot-age-how-to-deal-with-iot-data-and-create-features-for-machine-learning/
