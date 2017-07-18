@@ -44,3 +44,6 @@
 * https://www.analyticsvidhya.com/blog/2017/04/feature-engineering-in-iot-age-how-to-deal-with-iot-data-and-create-features-for-machine-learning/
 ## GIT
 * https://www.atlassian.com/git/tutorials/undoing-changes
+# Statistics
+## Relative risk: 
+* SE(log(RR)) https://stats.stackexchange.com/questions/126727/why-doesnt-standard-error-for-ratios-have-log-in-it
