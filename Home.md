@@ -34,6 +34,8 @@
 ## Google cloud
 ### Running jupyter notebook on cloud VM instance
 * https://stharrold.github.io/20151208-ipynb-on-gce-from-chrome.html
+### Connecting to Linux instances
+* https://cloud.google.com/compute/docs/instances/connecting-to-instance#standardssh
 ## Experience
 ### Install python packages
 * Find the missing packages
