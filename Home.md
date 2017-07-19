@@ -1,4 +1,6 @@
 # Wish List
+## Book
+* http://appliedpredictivemodeling.com/
 ## Parallel Computing
 * https://medium.com/@ageitgey/quick-tip-speed-up-your-python-data-processing-scripts-with-process-pools-cf275350163a
 ## Deep Learning
