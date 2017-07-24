@@ -13,6 +13,7 @@
 ## Deep Learning
 * http://yerevann.com/a-guide-to-deep-learning/
 * http://www.kdnuggets.com/2017/06/applying-deep-learning-real-world-problems.html
+* https://www.quora.com/What-is-the-vanishing-gradient-problem
 ### LSTM
 * https://medium.com/@aidangomez/let-s-do-this-f9b699de31d9
 ## NER 
