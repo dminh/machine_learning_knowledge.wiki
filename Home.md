@@ -37,6 +37,7 @@
 ## Visualization
 * https://github.com/plotly/dash
 * http://cds.nyu.edu/wp-content/uploads/2014/04/bertini_datascience_showcase_May12_2014.pdf
+* Tensorboard - Embedding Visualization: http://www.pinchofintelligence.com/simple-introduction-to-tensorboard-embedding-visualisation/
 ## Feature engineering
 * https://www.analyticsvidhya.com/blog/2017/04/feature-engineering-in-iot-age-how-to-deal-with-iot-data-and-create-features-for-machine-learning/
 ## For Fun
