@@ -54,6 +54,7 @@
 ### Install graphviz
 * pip install graphviz pydot-ng
 * sudo apt-get install graphviz
+* sudo apt-get install -f
 ## Feature Engineering
 ### For time series
 * https://www.analyticsvidhya.com/blog/2017/04/feature-engineering-in-iot-age-how-to-deal-with-iot-data-and-create-features-for-machine-learning/
