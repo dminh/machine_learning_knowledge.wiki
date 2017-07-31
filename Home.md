@@ -41,8 +41,6 @@
 * For text: http://ahmedbesbes.com/how-to-mine-newsfeed-data-and-extract-interactive-insights-in-python.html
 ## Feature engineering
 * https://www.analyticsvidhya.com/blog/2017/04/feature-engineering-in-iot-age-how-to-deal-with-iot-data-and-create-features-for-machine-learning/
-## For Fun
-* https://elitedatascience.com/machine-learning-iteration
 ## Google cloud
 ### Running jupyter notebook on cloud VM instance
 * https://stharrold.github.io/20151208-ipynb-on-gce-from-chrome.html
@@ -61,3 +59,6 @@
 # Statistics
 ## Relative risk: 
 * SE(log(RR)) https://stats.stackexchange.com/questions/126727/why-doesnt-standard-error-for-ratios-have-log-in-it
+## For Fun
+* https://elitedatascience.com/machine-learning-iteration
+* https://huyenchip.com/2017/07/28/confession.html
