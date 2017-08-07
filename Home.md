@@ -61,6 +61,7 @@
 * https://www.analyticsvidhya.com/blog/2017/04/feature-engineering-in-iot-age-how-to-deal-with-iot-data-and-create-features-for-machine-learning/
 ## GIT
 * https://www.atlassian.com/git/tutorials/undoing-changes
+* http://gitready.com/advanced/2009/02/25/keep-either-file-in-merge-conflicts.html
 # Statistics
 ## Relative risk: 
 * SE(log(RR)) https://stats.stackexchange.com/questions/126727/why-doesnt-standard-error-for-ratios-have-log-in-it
@@ -68,5 +69,3 @@
 * https://elitedatascience.com/machine-learning-iteration
 * https://huyenchip.com/2017/07/28/confession.html
 * Difference between training and practice: https://medium.com/merantix/picasso-a-free-open-source-visualizer-for-cnns-d8ed3a35cfc5
-# GIT
-* http://gitready.com/advanced/2009/02/25/keep-either-file-in-merge-conflicts.html
