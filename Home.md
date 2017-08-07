@@ -68,3 +68,5 @@
 * https://elitedatascience.com/machine-learning-iteration
 * https://huyenchip.com/2017/07/28/confession.html
 * Difference between training and practice: https://medium.com/merantix/picasso-a-free-open-source-visualizer-for-cnns-d8ed3a35cfc5
+# GIT
+* http://gitready.com/advanced/2009/02/25/keep-either-file-in-merge-conflicts.html
