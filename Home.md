@@ -47,15 +47,6 @@
 * https://stharrold.github.io/20151208-ipynb-on-gce-from-chrome.html
 ### Connecting to Linux instances
 * https://cloud.google.com/compute/docs/instances/connecting-to-instance#standardssh
-## Experience
-### Install python packages
-* Find the missing packages
-* Using `python -c 'import <package>'` to check whether the package is installed
-* pip install boto==2.47.0 gensim==2.2.0 google-compute-engine==2.4.0
-### Install graphviz
-* pip install graphviz pydot-ng
-* sudo apt-get install graphviz
-* sudo apt-get install -f
 ## Feature Engineering
 ### For time series
 * https://www.analyticsvidhya.com/blog/2017/04/feature-engineering-in-iot-age-how-to-deal-with-iot-data-and-create-features-for-machine-learning/
@@ -69,3 +60,14 @@
 * https://elitedatascience.com/machine-learning-iteration
 * https://huyenchip.com/2017/07/28/confession.html
 * Difference between training and practice: https://medium.com/merantix/picasso-a-free-open-source-visualizer-for-cnns-d8ed3a35cfc5
+## Experience
+### Install python packages
+* Find the missing packages
+* Using `python -c 'import <package>'` to check whether the package is installed
+* pip install boto==2.47.0 gensim==2.2.0 google-compute-engine==2.4.0
+### Install graphviz
+* pip install graphviz pydot-ng
+* sudo apt-get install graphviz
+* sudo apt-get install -f
+### Choose env on jupyter with conda
+* conda install nb_conda
