@@ -3,6 +3,7 @@
 * http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/
 * https://cacm.acm.org/magazines/2017/8/219605-data-science/fulltext
 * http://www.fast.ai/2016/12/08/org-structure/
+* List of conferences: http://www.kdnuggets.com/2013/11/top-conferences-data-mining-data-science.html
 
 ## Adversarial example
 * https://blog.openai.com/adversarial-example-research/
