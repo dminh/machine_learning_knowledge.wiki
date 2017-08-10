@@ -66,7 +66,7 @@
 * https://huyenchip.com/2017/07/28/confession.html
 * Difference between training and practice: https://medium.com/merantix/picasso-a-free-open-source-visualizer-for-cnns-d8ed3a35cfc5
 ## Imbalance
-* http://www.kdnuggets.com/2017/06/7-techniques-handle-imbalanced-data.html
+* Cluster the abundant class: http://www.kdnuggets.com/2017/06/7-techniques-handle-imbalanced-data.html
 ## General Experience
 ### Install python packages
 * Find the missing packages
