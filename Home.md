@@ -4,8 +4,9 @@
 * https://cacm.acm.org/magazines/2017/8/219605-data-science/fulltext
 * http://www.fast.ai/2016/12/08/org-structure/
 * List of conferences: 
-* * http://www.kdnuggets.com/2013/11/top-conferences-data-mining-data-science.html
-* * http://www.guide2research.com/topconf/machine-learning
+ * http://www.kdnuggets.com/2013/11/top-conferences-data-mining-data-science.html
+ * http://www.guide2research.com/topconf/machine-learning
+* Back-propagation: http://neuralnetworksanddeeplearning.com/chap2.html
 
 ## Adversarial example
 * https://blog.openai.com/adversarial-example-research/
