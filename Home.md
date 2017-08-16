@@ -47,6 +47,7 @@
 * Tensorboard - Embedding Visualization: http://www.pinchofintelligence.com/simple-introduction-to-tensorboard-embedding-visualisation/
 * Tensorboard - plugin - for computer vision: https://github.com/chrisranderson/beholder
 * For text: http://ahmedbesbes.com/how-to-mine-newsfeed-data-and-extract-interactive-insights-in-python.html
+* For keras model training - changes of weights when training: https://github.com/brannondorsey/keras_weight_animator
 ## Feature engineering
 * https://www.analyticsvidhya.com/blog/2017/04/feature-engineering-in-iot-age-how-to-deal-with-iot-data-and-create-features-for-machine-learning/
 * For CNN: https://medium.com/merantix/picasso-a-free-open-source-visualizer-for-cnns-d8ed3a35cfc5
