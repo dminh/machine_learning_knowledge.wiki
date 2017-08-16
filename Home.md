@@ -41,6 +41,7 @@
 * https://dev.twitter.com/overview/terms/agreement-and-policy
 ## Sentiment Datasets
 * https://www.w3.org/community/sentiment/wiki/Datasets
+
 ## Visualization
 * https://github.com/plotly/dash
 * http://cds.nyu.edu/wp-content/uploads/2014/04/bertini_datascience_showcase_May12_2014.pdf
@@ -48,6 +49,8 @@
 * Tensorboard - plugin - for computer vision: https://github.com/chrisranderson/beholder
 * For text: http://ahmedbesbes.com/how-to-mine-newsfeed-data-and-extract-interactive-insights-in-python.html
 * For keras model training - changes of weights when training: https://github.com/brannondorsey/keras_weight_animator
+* For visualizing data with numerical and categorical features: https://github.com/pair-code/facets
+
 ## Feature engineering
 * https://www.analyticsvidhya.com/blog/2017/04/feature-engineering-in-iot-age-how-to-deal-with-iot-data-and-create-features-for-machine-learning/
 * For CNN: https://medium.com/merantix/picasso-a-free-open-source-visualizer-for-cnns-d8ed3a35cfc5
