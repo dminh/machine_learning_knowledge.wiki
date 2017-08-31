@@ -1,6 +1,6 @@
 # Wish List
 1. [General](https://github.com/dminh/wish-list/wiki#general)
-2. [Adversarial example](https://github.com/dminh/wish-list/wiki#adversarial example)
+2. [Adversarial example](https://github.com/dminh/wish-list/wiki#adversarial-example)
 3. [Book]
 4. [Parallel Computing]
 5. [Deep Learning]
