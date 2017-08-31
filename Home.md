@@ -61,38 +61,52 @@
 * For text: http://ahmedbesbes.com/how-to-mine-newsfeed-data-and-extract-interactive-insights-in-python.html
 * For keras model training - changes of weights when training: https://github.com/brannondorsey/keras_weight_animator
 * For visualizing data with numerical and categorical features: https://github.com/pair-code/facets
+* CNN visualization: https://arxiv.org/abs/1311.2901
 
 ## Feature engineering
 * https://www.analyticsvidhya.com/blog/2017/04/feature-engineering-in-iot-age-how-to-deal-with-iot-data-and-create-features-for-machine-learning/
 * For CNN: https://medium.com/merantix/picasso-a-free-open-source-visualizer-for-cnns-d8ed3a35cfc5
+
 ## Google cloud
+
 ### Running jupyter notebook on cloud VM instance
 * https://stharrold.github.io/20151208-ipynb-on-gce-from-chrome.html
+
 ### Connecting to Linux instances
 * https://cloud.google.com/compute/docs/instances/connecting-to-instance#standardssh
+
 ## Feature Engineering
+
 ### For time series
 * https://www.analyticsvidhya.com/blog/2017/04/feature-engineering-in-iot-age-how-to-deal-with-iot-data-and-create-features-for-machine-learning/
+
 ## GIT
 * https://www.atlassian.com/git/tutorials/undoing-changes
 * http://gitready.com/advanced/2009/02/25/keep-either-file-in-merge-conflicts.html
+
 # Statistics
 ## Relative risk: 
 * SE(log(RR)) https://stats.stackexchange.com/questions/126727/why-doesnt-standard-error-for-ratios-have-log-in-it
+
 ## For Fun
 * https://elitedatascience.com/machine-learning-iteration
 * https://huyenchip.com/2017/07/28/confession.html
 * Difference between training and practice: https://medium.com/merantix/picasso-a-free-open-source-visualizer-for-cnns-d8ed3a35cfc5
+
 ## Imbalance
 * Cluster the abundant class: http://www.kdnuggets.com/2017/06/7-techniques-handle-imbalanced-data.html
+
 ## General Experience
 ### Install python packages
+
 * Find the missing packages
 * Using `python -c 'import <package>'` to check whether the package is installed
 * pip install boto==2.47.0 gensim==2.2.0 google-compute-engine==2.4.0
+
 ### Install graphviz
 * pip install graphviz pydot-ng
 * sudo apt-get install graphviz
 * sudo apt-get install -f
+
 ### Choose env on jupyter with conda
 * conda install nb_conda
