@@ -18,6 +18,7 @@
   * http://www.kdnuggets.com/2013/11/top-conferences-data-mining-data-science.html
   * http://www.guide2research.com/topconf/machine-learning
 * Back-propagation: http://neuralnetworksanddeeplearning.com/chap2.html
+* Set seed random numbers for Keras: https://machinelearningmastery.com/reproducible-results-neural-networks-keras/
 
 ## Adversarial example
 * https://blog.openai.com/adversarial-example-research/
