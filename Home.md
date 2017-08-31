@@ -23,34 +23,45 @@
 * https://blog.openai.com/adversarial-example-research/
 * https://github.com/tensorflow/cleverhans
 * https://github.com/bethgelab/foolbox
+
 ## Book
 * http://appliedpredictivemodeling.com/
+* https://machinelearningcoban.com/2017/03/12/convexity/#-gioi-thieu
+
 ## Parallel Computing
 * https://medium.com/@ageitgey/quick-tip-speed-up-your-python-data-processing-scripts-with-process-pools-cf275350163a
+
 ## Deep Learning
 * http://yerevann.com/a-guide-to-deep-learning/
 * http://www.kdnuggets.com/2017/06/applying-deep-learning-real-world-problems.html
 * https://www.quora.com/What-is-the-vanishing-gradient-problem
 * http://www.kdnuggets.com/2017/07/when-not-use-deep-learning.html
+
 ### LSTM
 * https://medium.com/@aidangomez/let-s-do-this-f9b699de31d9
+
 ## NER 
 * http://microposts2016.seas.upenn.edu/challenge.html
 * http://www.semantic-web-journal.net/system/files/swj1562.pdf
+
 ## Time series
 * https://codeburst.io/neural-networks-for-algorithmic-trading-volatility-forecasting-and-custom-loss-functions-c030e316ea7e
+
 ## Tensorflow
 * https://medium.com/@liyin_27935/tensorflow-cpus-and-gpus-configuration-9c223436d4ef
+
 ### Install GPU
 * https://www.tensorflow.org/install/install_linux
 * https://stackoverflow.com/questions/42013316/after-building-tensorflow-from-source-seeing-libcudart-so-and-libcudnn-errors
+
 ## Bot
 * https://www.botlibre.com/forum-post?id=5015
 * http://www.zachwhalen.net/posts/how-to-make-a-twitter-bot-with-google-spreadsheets-version-04/
 * https://botwiki.org/bots/
 * https://support.twitter.com/articles/76915
 * https://dev.twitter.com/overview/terms/agreement-and-policy
-## Sentiment Datasets
+
+## Datasets
 * https://www.w3.org/community/sentiment/wiki/Datasets
 
 ## Visualization
