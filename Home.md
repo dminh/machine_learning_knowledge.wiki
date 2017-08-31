@@ -50,6 +50,8 @@
 
 ## Tensorflow
 * https://medium.com/@liyin_27935/tensorflow-cpus-and-gpus-configuration-9c223436d4ef
+* Tutorials:
+  * https://github.com/vahidk/EffectiveTensorflow#basics
 
 ### Install GPU
 * https://www.tensorflow.org/install/install_linux
