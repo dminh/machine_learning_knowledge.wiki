@@ -1,5 +1,5 @@
 # Wish List
-1. [General](General)
+1. [General](https://github.com/dminh/wish-list/wiki#general)
 
 ## General
 * http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/
