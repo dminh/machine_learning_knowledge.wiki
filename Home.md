@@ -1,5 +1,14 @@
 # Wish List
 1. [General](https://github.com/dminh/wish-list/wiki#general)
+2. [Adversarial example](https://github.com/dminh/wish-list/wiki#adversarial example)
+3. [Book]
+4. [Parallel Computing]
+5. [Deep Learning]
+6. [Time series]
+7. [Tensorflow]
+8. [Bot]
+9. [Datasets]
+10.[Visualization]
 
 ## General
 * http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/
