@@ -1,14 +1,15 @@
 # Wish List
 1. [General](https://github.com/dminh/wish-list/wiki#general)
 2. [Adversarial example](https://github.com/dminh/wish-list/wiki#adversarial-example)
-3. [Book]
-4. [Parallel Computing]
-5. [Deep Learning]
-6. [Time series]
-7. [Tensorflow]
-8. [Bot]
-9. [Datasets]
-10.[Visualization]
+3. [Book](https://github.com/dminh/wish-list/wiki#book)
+4. [Parallel Computing](https://github.com/dminh/wish-list/wiki#parallel-computing)
+5. [Deep Learning](https://github.com/dminh/wish-list/wiki#deep-learning)
+6. [Time series](https://github.com/dminh/wish-list/wiki#time-series)
+7. [Tensorflow](https://github.com/dminh/wish-list/wiki#tensorflow)
+8. [Bot](https://github.com/dminh/wish-list/wiki#bot)
+9. [Datasets](https://github.com/dminh/wish-list/wiki#datasets)
+10. [Visualization](https://github.com/dminh/wish-list/wiki#visualization)
+11. [General Experience](https://github.com/dminh/wish-list/wiki#general-experience)
 
 ## General
 * http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/
