@@ -72,7 +72,9 @@
 * https://github.com/plotly/dash
 * http://cds.nyu.edu/wp-content/uploads/2014/04/bertini_datascience_showcase_May12_2014.pdf
 * Tensorboard - Embedding Visualization: http://www.pinchofintelligence.com/simple-introduction-to-tensorboard-embedding-visualisation/
-* Tensorboard - plugin - for computer vision: https://github.com/chrisranderson/beholder
+* Tensorboard - plugin - for computer vision: 
+  * https://github.com/chrisranderson/beholder
+  * https://research.googleblog.com/2017/09/build-your-own-machine-learning.html?utm_content=buffer32c43&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
 * For text: http://ahmedbesbes.com/how-to-mine-newsfeed-data-and-extract-interactive-insights-in-python.html
 * For keras model training - changes of weights when training: https://github.com/brannondorsey/keras_weight_animator
 * For visualizing data with numerical and categorical features: https://github.com/pair-code/facets
