@@ -127,3 +127,7 @@
 
 ### Choose env on jupyter with conda
 * conda install nb_conda
+
+# Algorithms for Categorical Data
+* https://github.com/Microsoft/LightGBM
+* https://github.com/fmfn/BayesianOptimization
