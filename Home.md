@@ -125,6 +125,10 @@
 * sudo apt-get install graphviz
 * sudo apt-get install -f
 
+### Install jupyterlab
+* pip install jupyter lab
+* jupyter serverextension enable --py jupyterlab --sys-prefix
+
 ### Choose env on jupyter with conda
 * conda install nb_conda
 
