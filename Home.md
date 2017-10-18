@@ -100,6 +100,9 @@
 ## GIT
 * https://www.atlassian.com/git/tutorials/undoing-changes
 * http://gitready.com/advanced/2009/02/25/keep-either-file-in-merge-conflicts.html
+* Merge - accept theirs:
+  * git checkout --theirs <file>
+  * git commit -a
 
 # Statistics
 ## Relative risk: 
