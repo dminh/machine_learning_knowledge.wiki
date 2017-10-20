@@ -138,3 +138,7 @@
 # Algorithms for Categorical Data
 * https://github.com/Microsoft/LightGBM
 * https://github.com/fmfn/BayesianOptimization
+
+# Others
+* Process bar: https://github.com/tqdm/tqdm
+* Google programming language: https://golang.org/
