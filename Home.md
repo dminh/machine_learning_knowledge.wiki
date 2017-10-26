@@ -32,6 +32,8 @@
 
 ## Parallel Computing
 * https://medium.com/@ageitgey/quick-tip-speed-up-your-python-data-processing-scripts-with-process-pools-cf275350163a
+* http://matthewrocklin.com/blog/work/2017/10/16/streaming-dataframes-1?utm_campaign=Data%2BElixir&utm_medium=email&utm_source=Data_Elixir_154
+* http://dask.pydata.org
 
 ## Deep Learning
 * http://yerevann.com/a-guide-to-deep-learning/
