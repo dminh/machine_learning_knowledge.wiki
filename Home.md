@@ -74,6 +74,7 @@
 * https://github.com/plotly/dash
 * http://cds.nyu.edu/wp-content/uploads/2014/04/bertini_datascience_showcase_May12_2014.pdf
 * Tensorboard - Embedding Visualization: http://www.pinchofintelligence.com/simple-introduction-to-tensorboard-embedding-visualisation/
+  * Running: tensorboard --logdir logs/o_6.3-3.1.1.zip/ --host 0.0.0.0
 * Tensorboard - plugin - for computer vision: 
   * https://github.com/chrisranderson/beholder
   * https://research.googleblog.com/2017/09/build-your-own-machine-learning.html?utm_content=buffer32c43&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer
