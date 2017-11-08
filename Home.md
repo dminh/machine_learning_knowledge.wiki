@@ -93,6 +93,8 @@
 
 ### Connecting to Linux instances
 * https://cloud.google.com/compute/docs/instances/connecting-to-instance#standardssh
+### Download directories/files from google cloud storage
+* gsutil -m cp -r gs://[BUCKET_NAME]/PATH/ DESTINATION/
 
 ## Feature Engineering
 
