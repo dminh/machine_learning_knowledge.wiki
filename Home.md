@@ -81,7 +81,9 @@
 * For text: http://ahmedbesbes.com/how-to-mine-newsfeed-data-and-extract-interactive-insights-in-python.html
 * For keras model training - changes of weights when training: https://github.com/brannondorsey/keras_weight_animator
 * For visualizing data with numerical and categorical features: https://github.com/pair-code/facets
-* CNN visualization: https://arxiv.org/abs/1311.2901
+* CNN visualization: 
+  * https://arxiv.org/abs/1311.2901
+  * http://cs231n.github.io/understanding-cnn/
 
 ## Feature engineering
 * https://www.analyticsvidhya.com/blog/2017/04/feature-engineering-in-iot-age-how-to-deal-with-iot-data-and-create-features-for-machine-learning/
