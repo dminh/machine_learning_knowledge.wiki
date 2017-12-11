@@ -44,8 +44,9 @@
 ### Techniques
 * https://github.com/philipperemy/keras-attention-mechanism
 
-### LSTM
+### RNNs
 * https://medium.com/@aidangomez/let-s-do-this-f9b699de31d9
+* https://distill.pub/2016/augmented-rnns/
 
 ## NER 
 * http://microposts2016.seas.upenn.edu/challenge.html
