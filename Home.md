@@ -38,8 +38,11 @@
 ## Deep Learning
 * http://yerevann.com/a-guide-to-deep-learning/
 * http://www.kdnuggets.com/2017/06/applying-deep-learning-real-world-problems.html
+### Issues
 * https://www.quora.com/What-is-the-vanishing-gradient-problem
 * http://www.kdnuggets.com/2017/07/when-not-use-deep-learning.html
+### Techniques
+* https://github.com/philipperemy/keras-attention-mechanism
 
 ### LSTM
 * https://medium.com/@aidangomez/let-s-do-this-f9b699de31d9
@@ -111,15 +114,6 @@
   * git checkout --theirs <file>
   * git commit -a
 
-# Statistics
-## Relative risk: 
-* SE(log(RR)) https://stats.stackexchange.com/questions/126727/why-doesnt-standard-error-for-ratios-have-log-in-it
-
-## For Fun
-* https://elitedatascience.com/machine-learning-iteration
-* https://huyenchip.com/2017/07/28/confession.html
-* Difference between training and practice: https://medium.com/merantix/picasso-a-free-open-source-visualizer-for-cnns-d8ed3a35cfc5
-
 ## Imbalance
 * Cluster the abundant class: http://www.kdnuggets.com/2017/06/7-techniques-handle-imbalanced-data.html
 
@@ -146,6 +140,13 @@
 * https://github.com/Microsoft/LightGBM
 * https://github.com/fmfn/BayesianOptimization
 
+# Statistics
+## Relative risk: 
+* SE(log(RR)) https://stats.stackexchange.com/questions/126727/why-doesnt-standard-error-for-ratios-have-log-in-it
+
 # Others
 * Process bar: https://github.com/tqdm/tqdm
 * Google programming language: https://golang.org/
+* https://elitedatascience.com/machine-learning-iteration
+* https://huyenchip.com/2017/07/28/confession.html
+* Difference between training and practice: https://medium.com/merantix/picasso-a-free-open-source-visualizer-for-cnns-d8ed3a35cfc5
