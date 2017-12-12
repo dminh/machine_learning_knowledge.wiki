@@ -43,6 +43,8 @@
 * http://www.kdnuggets.com/2017/07/when-not-use-deep-learning.html
 ### Techniques
 * https://github.com/philipperemy/keras-attention-mechanism
+### Auto-tuning
+* https://github.com/maxpumperla/hyperas
 
 ### RNNs
 * https://medium.com/@aidangomez/let-s-do-this-f9b699de31d9
