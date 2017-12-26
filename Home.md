@@ -45,6 +45,8 @@
 * https://github.com/philipperemy/keras-attention-mechanism
 ### Auto-tuning
 * https://github.com/maxpumperla/hyperas
+### Nets
+* https://jhui.github.io/2017/11/03/Dynamic-Routing-Between-Capsules/
 
 ### RNNs
 * https://medium.com/@aidangomez/let-s-do-this-f9b699de31d9
