@@ -41,6 +41,7 @@
 * https://www.quora.com/What-is-the-vanishing-gradient-problem
 * http://www.kdnuggets.com/2017/07/when-not-use-deep-learning.html
 * Human accuracy: http://karpathy.github.io/2014/09/02/what-i-learned-from-competing-against-a-convnet-on-imagenet/
+* DEBUG: https://blog.slavv.com/37-reasons-why-your-neural-network-is-not-working-4020854bd607
 ### Techniques
 * https://github.com/philipperemy/keras-attention-mechanism
 ### Auto-tuning
