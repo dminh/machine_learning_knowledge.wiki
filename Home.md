@@ -65,6 +65,9 @@
 * Tutorials:
   * https://github.com/vahidk/EffectiveTensorflow#basics
 
+## Keras
+* Theano 2 tensorflow: https://github.com/keras-team/keras/wiki/Converting-convolution-kernels-from-Theano-to-TensorFlow-and-vice-versa
+
 ### Install GPU
 * https://www.tensorflow.org/install/install_linux
 * https://stackoverflow.com/questions/42013316/after-building-tensorflow-from-source-seeing-libcudart-so-and-libcudnn-errors
