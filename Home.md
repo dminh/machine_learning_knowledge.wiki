@@ -133,6 +133,7 @@
 * Find the missing packages
 * Using `python -c 'import <package>'` to check whether the package is installed
 * pip install boto==2.47.0 gensim==2.2.0 google-compute-engine==2.4.0
+* conda install gensim
 
 ### Install graphviz
 * pip install graphviz pydot-ng
