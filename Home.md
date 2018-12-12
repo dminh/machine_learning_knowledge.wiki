@@ -1,8 +1,9 @@
 * [General](https://github.com/dminh/wish-list/wiki#general)
-* [Issues](https://github.com/dminh/wish-list/wiki#issues)
-* [DL](https://github.com/dminh/wish-list/wiki#dl-techniques)
+* [ML Issues](https://github.com/dminh/wish-list/wiki#ml-issues)
+* [DL Techniques](https://github.com/dminh/wish-list/wiki#dl-techniques)
 * [NLP](https://github.com/dminh/wish-list/wiki#nlp)
 * [Time series](https://github.com/dminh/wish-list/wiki#time-series)
+* [Feature Engineering](https://github.com/dminh/wish-list/wiki#feature-engineering)
 * [Adversarial example](https://github.com/dminh/wish-list/wiki#adversarial-example)
 * [Book](https://github.com/dminh/wish-list/wiki#book)
 * [Parallel Computing](https://github.com/dminh/wish-list/wiki#parallel-computing)
@@ -27,7 +28,7 @@
 * Back-propagation: http://neuralnetworksanddeeplearning.com/chap2.html
 * Set seed random numbers for Keras: https://machinelearningmastery.com/reproducible-results-neural-networks-keras/
 
-## Issues
+## ML Issues
 * https://www.quora.com/What-is-the-vanishing-gradient-problem
 * http://www.kdnuggets.com/2017/07/when-not-use-deep-learning.html
 * Human accuracy: http://karpathy.github.io/2014/09/02/what-i-learned-from-competing-against-a-convnet-on-imagenet/
@@ -47,6 +48,11 @@
 
 ## Time series
 * https://codeburst.io/neural-networks-for-algorithmic-trading-volatility-forecasting-and-custom-loss-functions-c030e316ea7e
+
+## Feature engineering
+* https://www.analyticsvidhya.com/blog/2017/04/feature-engineering-in-iot-age-how-to-deal-with-iot-data-and-create-features-for-machine-learning/
+* For CNN: https://medium.com/merantix/picasso-a-free-open-source-visualizer-for-cnns-d8ed3a35cfc5
+* For time series: https://www.analyticsvidhya.com/blog/2017/04/feature-engineering-in-iot-age-how-to-deal-with-iot-data-and-create-features-for-machine-learning/
 
 ## Adversarial example
 * https://blog.openai.com/adversarial-example-research/
@@ -102,10 +108,6 @@
   * https://arxiv.org/abs/1311.2901
   * http://cs231n.github.io/understanding-cnn/
 
-## Feature engineering
-* https://www.analyticsvidhya.com/blog/2017/04/feature-engineering-in-iot-age-how-to-deal-with-iot-data-and-create-features-for-machine-learning/
-* For CNN: https://medium.com/merantix/picasso-a-free-open-source-visualizer-for-cnns-d8ed3a35cfc5
-
 ## Google cloud
 
 ### Running jupyter notebook on cloud VM instance
@@ -115,11 +117,6 @@
 * https://cloud.google.com/compute/docs/instances/connecting-to-instance#standardssh
 ### Download directories/files from google cloud storage
 * gsutil -m cp -r gs://[BUCKET_NAME]/PATH/ DESTINATION/
-
-## Feature Engineering
-
-### For time series
-* https://www.analyticsvidhya.com/blog/2017/04/feature-engineering-in-iot-age-how-to-deal-with-iot-data-and-create-features-for-machine-learning/
 
 ## GIT
 * https://www.atlassian.com/git/tutorials/undoing-changes
