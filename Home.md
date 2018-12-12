@@ -12,6 +12,7 @@
 * [General Experience](https://github.com/dminh/wish-list/wiki#general-experience)
 
 ## General
+* Tencent AI Lab: https://ai.tencent.com/ailab/paper-list.html
 * Google AI blog: https://ai.googleblog.com/
 * Kaggle toxic comment classification challenge: https://medium.com/the-artificial-impostor/review-kaggle-toxic-comment-classification-challenge-part-1-934447339309
 * http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/
