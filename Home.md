@@ -38,9 +38,10 @@
 * https://jhui.github.io/2017/11/03/Dynamic-Routing-Between-Capsules/
 * http://yerevann.com/a-guide-to-deep-learning/
 * http://www.kdnuggets.com/2017/06/applying-deep-learning-real-world-problems.html
+* https://medium.com/@aidangomez/let-s-do-this-f9b699de31d9
+* https://distill.pub/2016/augmented-rnns/
 
-## NLP
-### NER 
+## NLP 
 * http://microposts2016.seas.upenn.edu/challenge.html
 * http://www.semantic-web-journal.net/system/files/swj1562.pdf
 
@@ -63,10 +64,6 @@
 
 ### Auto-tuning
 * https://github.com/maxpumperla/hyperas
-
-### RNNs
-* https://medium.com/@aidangomez/let-s-do-this-f9b699de31d9
-* https://distill.pub/2016/augmented-rnns/
 
 ## Tensorflow
 * https://medium.com/@liyin_27935/tensorflow-cpus-and-gpus-configuration-9c223436d4ef
