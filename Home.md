@@ -15,6 +15,7 @@
 * [General Experience](https://github.com/dminh/wish-list/wiki#general-experience)
 
 ## General
+* https://towardsdatascience.com/how-to-build-a-data-science-portfolio-5f566517c79c
 * DeepMind: https://deepmind.com/research/publications/
 * Tencent AI Lab: https://ai.tencent.com/ailab/paper-list.html
 * Google AI blog: https://ai.googleblog.com/
