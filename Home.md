@@ -1,9 +1,11 @@
 * [General](https://github.com/dminh/wish-list/wiki#general)
+* [Issues](https://github.com/dminh/wish-list/wiki#issues)
+* [DL](https://github.com/dminh/wish-list/wiki#dl-techniques)
+* [NLP](https://github.com/dminh/wish-list/wiki#nlp)
+* [Time series](https://github.com/dminh/wish-list/wiki#time-series)
 * [Adversarial example](https://github.com/dminh/wish-list/wiki#adversarial-example)
 * [Book](https://github.com/dminh/wish-list/wiki#book)
 * [Parallel Computing](https://github.com/dminh/wish-list/wiki#parallel-computing)
-* [Deep Learning](https://github.com/dminh/wish-list/wiki#deep-learning)
-* [Time series](https://github.com/dminh/wish-list/wiki#time-series)
 * [Tensorflow](https://github.com/dminh/wish-list/wiki#tensorflow)
 * [Keras](https://github.com/dminh/wish-list/wiki#keras)
 * [Bot](https://github.com/dminh/wish-list/wiki#bot)
@@ -25,6 +27,26 @@
 * Back-propagation: http://neuralnetworksanddeeplearning.com/chap2.html
 * Set seed random numbers for Keras: https://machinelearningmastery.com/reproducible-results-neural-networks-keras/
 
+## Issues
+* https://www.quora.com/What-is-the-vanishing-gradient-problem
+* http://www.kdnuggets.com/2017/07/when-not-use-deep-learning.html
+* Human accuracy: http://karpathy.github.io/2014/09/02/what-i-learned-from-competing-against-a-convnet-on-imagenet/
+* DEBUG: https://blog.slavv.com/37-reasons-why-your-neural-network-is-not-working-4020854bd607
+
+## DL Techniques
+* https://github.com/philipperemy/keras-attention-mechanism
+* https://jhui.github.io/2017/11/03/Dynamic-Routing-Between-Capsules/
+* http://yerevann.com/a-guide-to-deep-learning/
+* http://www.kdnuggets.com/2017/06/applying-deep-learning-real-world-problems.html
+
+## NLP
+### NER 
+* http://microposts2016.seas.upenn.edu/challenge.html
+* http://www.semantic-web-journal.net/system/files/swj1562.pdf
+
+## Time series
+* https://codeburst.io/neural-networks-for-algorithmic-trading-volatility-forecasting-and-custom-loss-functions-c030e316ea7e
+
 ## Adversarial example
 * https://blog.openai.com/adversarial-example-research/
 * https://github.com/tensorflow/cleverhans
@@ -39,31 +61,12 @@
 * http://matthewrocklin.com/blog/work/2017/10/16/streaming-dataframes-1?utm_campaign=Data%2BElixir&utm_medium=email&utm_source=Data_Elixir_154
 * http://dask.pydata.org
 
-## Deep Learning
-* http://yerevann.com/a-guide-to-deep-learning/
-* http://www.kdnuggets.com/2017/06/applying-deep-learning-real-world-problems.html
-### Issues
-* https://www.quora.com/What-is-the-vanishing-gradient-problem
-* http://www.kdnuggets.com/2017/07/when-not-use-deep-learning.html
-* Human accuracy: http://karpathy.github.io/2014/09/02/what-i-learned-from-competing-against-a-convnet-on-imagenet/
-* DEBUG: https://blog.slavv.com/37-reasons-why-your-neural-network-is-not-working-4020854bd607
-### Techniques
-* https://github.com/philipperemy/keras-attention-mechanism
 ### Auto-tuning
 * https://github.com/maxpumperla/hyperas
-### Nets
-* https://jhui.github.io/2017/11/03/Dynamic-Routing-Between-Capsules/
 
 ### RNNs
 * https://medium.com/@aidangomez/let-s-do-this-f9b699de31d9
 * https://distill.pub/2016/augmented-rnns/
-
-## NER 
-* http://microposts2016.seas.upenn.edu/challenge.html
-* http://www.semantic-web-journal.net/system/files/swj1562.pdf
-
-## Time series
-* https://codeburst.io/neural-networks-for-algorithmic-trading-volatility-forecasting-and-custom-loss-functions-c030e316ea7e
 
 ## Tensorflow
 * https://medium.com/@liyin_27935/tensorflow-cpus-and-gpus-configuration-9c223436d4ef
